@@ -1,0 +1,27 @@
+{
+  "name": "package-nix-test",
+  "version": "1.0.0",
+  "description": "Test package.json for package.nix utility",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "webpack --mode production",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist/",
+    "deploy": "npm run build && deploy-script.sh",
+    "db:migrate": "knex migrate:latest",
+    "db:seed": "knex seed:run",
+    "format": "prettier --write .",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^2.8.0"
+  }
+}
